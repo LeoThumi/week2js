@@ -1,9 +1,6 @@
 :root {
-    font-family: 'DM Sans', sans-serif;
     color: #20241f;
     background: #f7f7f2;
-    font-synthesis: none;
-    text-rendering: optimizeLegibility;
     --ink: #20241f;
     --muted: #85897f;
     --green: #42765b;
