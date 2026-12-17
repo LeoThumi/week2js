@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Daily Dish</title>
+    <link rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <main>
+        <header class="topbar">
+            Daily Tracking
+            <span class="today" id="today"></span>
+        </header>
+        <section class="intro">
+            <h1>Eat well, Live well</h1>
+            <p>Keep track of what's on your plate today.</p>
+        </section>
+        <section class="dashboard" aria-label="Daily calorie tracker">
+            <article class="summary-card card">
+                <div class="card-top">
+                    <div>
+                        <span>TODAY'S INTAKE</span>
+                        <h2>
+                            <span id="total-calories">0</span>
+                            <small> kcal</small>
+                        </h2>
+                    </div>
+                </div>
+                <div class="goal-row">
+                    <span>Daily goal</span>
+                    <strong><span id="goal-value">2,000</span> kcal</strong>
+                </div>
+                <div class="progress-track" role="progressbar" aria-label="Daily calorie goal progress"
+                    aria-valuemin="0" aria-valuemax="2000">
+                    <div class="progress-fill" id="progress-fill"></div>
+                </div>
+                <div class="progress-caption">
+                    <span id="progress-message">It's the small things</span>
+                    <span id="progress-percent">0%</span>
+                </div>
+            </article>
+            <article class="entries-card card">
+                <div class="section-heading">
+                    <div>
+                        <span class="label">YOUR FOOD LOG</span>
+                        <h2>Today's bites <span class="count-pill" id="item-count">0</span></h2>
+                    </div>
+                    <button class="text-button" id="reset-button" type="button">Reset day 
+                        <span aria-hidden="true">↻</span>
+                    </button>
+                </div>
+                <ul class="food-list" id="food-list" aria-live="polite"></ul>
+                <div class="empty-state" id="empty-state">
+                    <span class="empty-plate" aria-hidden="true">◌</span>
+                    <p>Nothing on your plate yet.</p>
+                    <span>Add your first bite below.</span>
+                </div>
+            </article>
+            <article class="add-card card">
+                <div class="section-heading add-heading">
+                    <div>
+                        <span class="label">ADD TO YOUR DAY</span>
+                        <h2>What did you eat?</h2>
+                    </div>
+                </div>
+                <form id="food-form">
+                    <label class="field">
+                        <span>Food or meal</span>
+                        <input id="food-name" name="food" type="text" placeholder="e.g Chapati" required>
+                    </label>
+                    <label class="field calorie-field">
+                        <span>Calories</span>
+                        <div class="input-wrap">
+                            <input id="food-calories" name="calories" type="number" placeholder="320" required>
+                            <span>kcal</span>
+                        </div>
+                    </label>
+                    <button class="add-button" type="submit">
+                        <span aria-hidden="true">+</span> Add to food
+                    </button>
+                    <p class="form-note" id="form-note" aria-live="polite">A good day starts with one small step.</p>
+                </form>
+            </article>
+        </section>
+        <footer>Made for mindful moments</footer>
+    </main>
+</body>
+
+</html>
